@@ -24,7 +24,10 @@ pub fn init(config: Config) -> Result<String, String> {
     if !config.enabled {
         return Err(String::from("Component is disabled"));
     }
-    Ok(format!("SigmaOS-translations v{} initialised", config.version))
+    Ok(format!(
+        "SigmaOS-translations v{} initialised",
+        config.version
+    ))
 }
 
 #[cfg(test)]
@@ -54,7 +57,10 @@ mod tests {
     #[test]
     fn test_init_disabled() {
         // Arrange
-        let config = Config { enabled: false, version: String::from("0.1.0") };
+        let config = Config {
+            enabled: false,
+            version: String::from("0.1.0"),
+        };
         // Act
         let result = init(config);
         // Assert
