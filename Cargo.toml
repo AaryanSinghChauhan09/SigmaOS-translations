@@ -10,3 +10,7 @@ name = "sigmaos_translations"
 path = "src/lib.rs"
 
 [dependencies]
+
+[[bin]]
+name = "sigmaos-translations"
+path = "src/main.rs"
