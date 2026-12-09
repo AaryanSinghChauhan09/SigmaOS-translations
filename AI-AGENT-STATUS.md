@@ -8,11 +8,11 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-translations
 - **Description:** Translation catalogue manager
-- **Implementation:** Rust crate — 1 source file(s), ~69 LOC
+- **Implementation:** Rust crate — 2 source file(s), ~419 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** consolidate: stub folded into SigmaOS-locale-manager (25 hours ago)
-- **Working tree:** 1 uncommitted change(s)
+- **Last commit:** Implement translations (.po catalog parser + coverage) (27 minutes ago)
+- **Working tree:** clean
 
 ## Connection status
 
@@ -25,7 +25,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 ## AI agent rules for future development
 
-Inspired by: SigmaOS fleet conventions (distro-grade engineering discipline)
+Inspired by: Inspired by GNU gettext and Weblate conventions: 
 
 Fleet-wide rules (apply to every change in this repo):
 
