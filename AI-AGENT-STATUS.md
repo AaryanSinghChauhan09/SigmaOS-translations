@@ -11,7 +11,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 - **Implementation:** Rust crate — 2 source file(s), ~419 LOC
 - **Language:** rust · **Maturity:** unknown
 - **Tests:** `tests/` present · **CI workflows:** 1
-- **Last commit:** Implement translations (.po catalog parser + coverage) (27 minutes ago)
+- **Last commit:** docs: add AI-AGENT-STATUS.md (generated working/connection status + agent rules) (4 hours ago)
 - **Working tree:** clean
 
 ## Connection status
@@ -26,6 +26,9 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## AI agent rules for future development
 
 Inspired by: Inspired by GNU gettext and Weblate conventions: 
+- Study the named open-source counterpart(s) for interface,
+  edge-case, and packaging conventions; adopt what fits SigmaOS
+  identity and record deliberate divergences in the wiki.
 
 Fleet-wide rules (apply to every change in this repo):
 
