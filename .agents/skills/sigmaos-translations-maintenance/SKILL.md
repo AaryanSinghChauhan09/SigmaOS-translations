@@ -1,6 +1,6 @@
 ---
 name: sigmaos-translations-maintenance
-description: Maintain SigmaOS-translations (system): Translation catalogue manager
+description: "Maintain SigmaOS-translations (system): Translation catalogue manager"
 ---
 
 # SigmaOS-translations Maintenance & Parity Skill
